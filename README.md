@@ -1,40 +1,27 @@
 # FUTURE_DS_03
-## 🚀 Project Overview
-This project is part of the Future Intern Data Analyst Task.
+# Bank Marketing Campaign Analysis Dashboard
 
-The objective is to analyze customer data and build an interactive Power BI dashboard to track marketing funnel performance.
+## Project Overview
+This project presents an interactive Power BI dashboard built using the Bank Marketing dataset. The dashboard analyzes customer data to identify marketing performance, customer distribution, and campaign conversion insights.
 
----
+## Features
+- Total Customers KPI
+- Average Balance KPI
+- Customer Distribution by Job
+- Customer Distribution by Education
+- Monthly Customer Analysis
+- Marketing Funnel (Subscription Analysis)
+- Interactive Slicers (Month, Job, Marital Status, Education)
 
-## 📊 Dashboard Features
-- Funnel Analysis (Leads → Converted)
-- Conversion Rate KPI
-- Contact Rate Analysis
-- Job-wise Customer Insights
-- Monthly Performance Trends
+## Tools Used
+- Microsoft Power BI
+- Microsoft Excel
 
----
+## Dataset
+Bank Marketing Dataset (Cleaned)
 
-## 🛠 Tools Used
-- Power BI
-- Excel
-- DAX
-
----
-
-## 📷 Dashboard Preview
-(Add screenshots here)
-
----
-
-## 📈 Key Insights
-- Highest drop-off occurs at early funnel stages
-- Customer engagement improves conversion rate
-- Certain job categories perform better
-
----
-
-## 📁 Files Included
-- Power BI Dashboard (.pbix)
-- Dataset (.xlsx)
-- Project Report
+## Key Insights
+- Analyzed customer demographics.
+- Compared customer count across job and education categories.
+- Tracked monthly customer distribution.
+- Evaluated campaign conversion using a funnel chart.
